@@ -1,10 +1,11 @@
-Welcome to the SDE_SportApp wiki!
+### Welcome to the SDE_SportApp wiki!
+## You will be able to find a detailed description of each endpoint of the application.
 
-
-
-## Endpoint : 
 For the moment this project has not been put online, so it will only work locally on your machine.
 Base URL : http://localhost:8081
+
+
+### Endpoint not requiring authentication : 
 
 # REGISTER 
 
@@ -21,11 +22,12 @@ REQUEST BODY  :
         "password" : "1234"
 }
 
-RESPONSE : 
-{   "email": "example@gmail.com",
-    "username": "example"
-}
+RESPONSE : <br>
+{ <br>  "email": "example@gmail.com",<br> 
+    "username": "example"<br> 
+}<br> 
 The apps send your email and your username to confirm your registration.
+You will also receive an email to confirm your account.
 
 ## LOGIN 
 
