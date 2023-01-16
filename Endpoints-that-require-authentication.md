@@ -44,7 +44,7 @@ URL :  /save_exo?id=1 <br>
 Description : <br>
 This endpoint allows you to save an exos of "exercise_list" in your own list, to be able to use it later.<br>
 
-## EXERCICE
+### GET EXERCICE 
 
 Method : GET <br>
 URL : /exercice <br>
@@ -66,7 +66,7 @@ RESPONSE : <br>
 ]<br>
 
 
-### EXERCICE 
+### POST EXERCICE 
 
 Method : POST <br>
 URL : /exercice<br>
