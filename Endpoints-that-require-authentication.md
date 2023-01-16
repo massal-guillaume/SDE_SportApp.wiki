@@ -38,8 +38,8 @@ As an example this is the first exercise in the list that this endpoint will ret
 
 ### SAVE EXO
 
-Method : POST 
-URL :  /save_exo?id=1
+Method : POST <br>
+URL :  /save_exo?id=1 <br>
 
 Description : <br>
 This endpoint allows you to save an exos of "exercise_list" in your own list, to be able to use it later.<br>
