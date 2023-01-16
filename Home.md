@@ -1,7 +1,8 @@
 ### Welcome to the SDE_SportApp wiki!
-## You will be able to find a detailed description of each endpoint of the application.
 
-For the moment this project has not been put online, so it will only work locally on your machine.
+You will be able to find a detailed description of each endpoint of the application.<br>
+
+For the moment this project has not been put online, so it will only work locally on your machine.<br>
 Base URL : http://localhost:8081
 
 
