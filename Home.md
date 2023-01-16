@@ -3,25 +3,30 @@ Welcome to the SDE_SportApp wiki!
 
 
 ## Endpoint : 
-
+For the moment this project has not been put online, so it will only work locally on your machine.
 Base URL : http://localhost:8081
 
-## REGISTER 
-Post : /register
+# REGISTER 
 
-Body : 
-{
-        "email": "example@gmail.com",
+Methode : Post
+URL : /register
+
+Description : 
+This endpoint allow you to register on the app. A unique email and username must be given.
+ After entering valid identifiers, you will receive an email to confirm your registration.
+
+REQUEST BODY  : 
+{       "email": "example@gmail.com",
         "username" : "example",
         "password" : "1234"
 }
 
-Response : 
-
-{
-    "email": "example@gmail.com",
+RESPONSE : 
+{   "email": "example@gmail.com",
     "username": "example"
 }
+The apps send your email and your username to confirm your registration.
+
 ## LOGIN 
 
 Post : /login
