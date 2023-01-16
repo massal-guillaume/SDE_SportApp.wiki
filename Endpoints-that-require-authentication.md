@@ -1,71 +1,103 @@
-## ENDPOINT That need AUTH TOKEN : 
+### NEW PASSWORD
 
-## NewPassword
-POST /newpassword
-{
-  "password" = "newpassword"
-}
+Methode : POST <br>
+URL : /newpassword <br>
 
-## liste_exercice
+Description : <br>
+Allows you to change your current password to ones of your choice.
 
-GET /liste_exercice
+REQUEST BODY : <br>
+{<br>
+  "password" = "newpassword"<br>
+}<br>
 
-Response : 
-{
-        "id": 1,
-        "name": "2 Handed Kettlebell Swing",
-        "categorie": "Abs",
-        "currentWeight": 0,
-        "muscle": "",
-        "description": "<p>Two Handed Russian Style Kettlebell swing</p>",
-        "history": null
- }
 
-## Save EXO 
 
-POST /save_exo?id=3
+### EXERCICE LISTE
 
+Method : GET <br>
+URL : /liste_exercice<br>
+
+Descriptions :
+ This endpoint allows you to get all the exercises available in the applications.<br>
+ Their IDs allow you to save them to your own list.<br>
+
+
+RESPONSE : <br>
+{<br>
+        "id": 1,<br>
+        "name": "2 Handed Kettlebell Swing",<br>
+        "categorie": "Abs",<br>
+        "currentWeight": 0,<br>
+        "muscle": "",<br>
+        "description": "<p>Two Handed Russian Style Kettlebell swing</p>",<br>
+        "history": null<br>
+ }<br>
+
+As an example this is the first exercise in the list that this endpoint will return to you. It will return you in total more than 200 exercises.<br>
+
+### SAVE EXO
+
+Method : POST 
+URL :  /save_exo?id=1
+
+Descriptions : <br>
+This endpoint allows you to save an exos of "exercise_list" in your own list, to be able to use it later.<br>
 
 ## EXERCICE
 
-GET /exercice
+Method : GET <br>
+URL : /exercice <br>
 
-RESPONSE : 
-[
-{
-        "id": 1,
-        "name": "2 Handed Kettlebell Swing",
-        "categorie": "Abs",
-        "currentWeight": 0,
-        "muscle": "",
-        "description": "<p>Two Handed Russian Style Kettlebell swing</p>",
-        "history": {}
-    }
-]
+Descritpions : <br>
+This endpoint will return your complete exercise list saved in your personal list.<br>
 
-POST /exercice
-{
-  "id" = 3,
-  "weight" = 4
+RESPONSE : <br>
+[<br>
+{<br>
+        "id": 1,<br>
+        "name": "2 Handed Kettlebell Swing",<br>
+        "categorie": "Abs",<br>
+        "currentWeight": 0,<br>
+        "muscle": "",<br>
+        "description": "<p>Two Handed Russian Style Kettlebell swing</p>",<br>
+        "history": {}<br>
+    }<br>
+]<br>
 
-}
 
-## Category 
+### EXERCICE 
 
-GET /category 
+Method : POST <br>
+URL : /exercice<br>
 
-Response : 
-{
-  "category":
-   [
-    {
-    "name"= "chest"
-    },
-    {
-    "name"="legs"
-    }
-  
-   ]
+Descriptions : <br>
+Allows you to update your evolutions in a chosen exos. <br>
 
-}
+REQUEST BODY : <br>
+{<br>
+  "id" = 3,<br>
+  "weight" = 4<br>
+}<br>
+
+### CATEGORY 
+
+Method : GET <br>
+URL :  /category <br>
+
+Description : <br>
+Allow you to retrieve all exercise categories that are present in the application <br> 
+
+RESPONSE : <br>
+{ <br>
+  "category": <br>
+   [ <br>
+    { <br>
+    "name"= "chest" <br>
+    }, <br>
+    { <br>
+    "name"="legs" <br>
+    } <br>
+   ] <br>
+} <br>
 
