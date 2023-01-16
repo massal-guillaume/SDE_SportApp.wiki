@@ -1,4 +1,4 @@
-# Welcome to the SDE_SportApp wiki!
+# Welcome to the SDE_SportRecap App wiki!
 
 You will be able to find a detailed description of each endpoint of the application.<br>
 
@@ -52,93 +52,57 @@ RESPONSE :
 }
 This is an exemple of the AUTH token that you will receive after a successful login.
 
-## RECONFIRMATION
+### CONFIRMATION
 
-Post : /reconfirmation?email="example@gmail.com"
+Methode : Post<br>
+URL : /confirmation?token="tokenexample"<br>
 
-Response : 
-{
-  "email": "example@gmail.com",
-   "username": "example"
-}
+Description : 
+This endpoint is used to validate your account. It is necessary to have a token that is linked to your account to validate the registration.<br>
+This token can only be found as a link in the confirmation email sent to you.<br>
 
-## /resetpasswordRequest 
+RESPONSE : <br>
 
-Get /resetpasswordRequest?email="example@gmail.com"
-
-Response 
-{
-  "An Email have been send on your mailbox with your new password"
-}
-
-## ENDPOINT That need AUTH TOKEN : 
-
-## NewPassword
-POST /newpassword
-{
-  "password" = "newpassword"
-}
-
-## liste_exercice
-
-GET /liste_exercice
-
-Response : 
-{
-        "id": 1,
-        "name": "2 Handed Kettlebell Swing",
-        "categorie": "Abs",
-        "currentWeight": 0,
-        "muscle": "",
-        "description": "<p>Two Handed Russian Style Kettlebell swing</p>",
-        "history": null
- }
-
-## Save EXO 
-
-POST /save_exo?id=3
+You will be redirected to a page that will tell you that your registration has been validated. <br>
 
 
-## EXERCICE
+### RECONFIRMATION
 
-GET /exercice
+Methode : POST <br>
+URL : /reconfirmation?email="example@gmail.com" <br>
 
-RESPONSE : 
-[
-{
-        "id": 1,
-        "name": "2 Handed Kettlebell Swing",
-        "categorie": "Abs",
-        "currentWeight": 0,
-        "muscle": "",
-        "description": "<p>Two Handed Russian Style Kettlebell swing</p>",
-        "history": {}
-    }
-]
+Description : 
+If you have lost the confirmation email or your link has expired, this endpoint allows you to request a new one.<br>
 
-POST /exercice
-{
-  "id" = 3,
-  "weight" = 4
+Response : <br>
+{<br>
+  "email": "example@gmail.com",<br>
+   "username": "example"<br>
+}<br>
 
-}
+The apps send your email and your username to confirm that you will receive a new confirmation email.<br>
 
-## Category 
+### RESET PASSWORD REQUEST
 
-GET /category 
+Methode : GET<br>
+URL : /resetpasswordRequest?email="example@gmail.com"<br>
 
-Response : 
-{
-  "category":
-   [
-    {
-    "name"= "chest"
-    },
-    {
-    "name"="legs"
-    }
-  
-   ]
+Description : <br>
+This endpoint is used to make a request to reset its password.<br>
+An email will be sent to your mailbox to confirm this action.<br>
 
-}
+
+### RESET PASSWORD 
+
+Methode : GET
+URL : /resetpassword?token="secretToken"
+
+Description : <br>
+This endpoint is used to replace your password with a new password, given by the app.<br> 
+It is necessary to have a token that is linked to your account to access this endpoint.<br>
+This token can only be found as a link in the email sent to you.<br>
+
+RESPONSE : <br> 
+Second mail with your new password. You can now connect with this password and use <br>
+the endpoint /newpassword to change this password<br>
 
