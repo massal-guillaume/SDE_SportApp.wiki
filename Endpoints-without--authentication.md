@@ -10,8 +10,8 @@ Base URL : http://localhost:8081
 
 ### REGISTER 
 
-Methode : Post
-URL : /register
+Methode : Post <br>
+URL : /register <br>
 
 Description : <br>
 This endpoint allow you to register on the app. A unique email and username must be given.<br>
@@ -28,16 +28,16 @@ RESPONSE : <br>
     "username": "example"<br> 
 }<br> 
 <br>
-The apps send your email and your username to confirm your registration.
+The apps send your email and your username to confirm your registration. <br>
 You will also receive an email to confirm your account.
 
 ### LOGIN 
 
-Methode : Post
-URL : /login
+Methode : Post <br>
+URL : /login <br>
 
 Description : 
-This endpoint allows you to log into the application if you are registered and your account is confirmed.
+This endpoint allows you to log into the application if you are registered and your account is confirmed.<br>
 You will receive an authentication token that you can use to access your personal data on the app
 
 REQUEST BODY :
@@ -46,10 +46,10 @@ REQUEST BODY :
   "password" : "1234"<br> 
 }
 
-RESPONSE : 
-{
-    "access-token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.MDgxL2xvZ2luIiwiZXhwIjoxNjczOTUyMDYwfQ.A52pATOGd-e9UGTWztlaatfvUP_0lNuzIVHia6ZhZQk"
-}
+RESPONSE : <br>
+{ <br>
+    "access-token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.MDgxL2xvZ2luIiwiZXhwIjoxNjczOTUyMDYwfQ.A52pATOGd-e9UGTWztlaatfvUP_0lNuzIVHia6ZhZQk"<br>
+}<br>
 This is an exemple of the AUTH token that you will receive after a successful login.
 
 ### CONFIRMATION
@@ -57,7 +57,7 @@ This is an exemple of the AUTH token that you will receive after a successful lo
 Methode : Post<br>
 URL : /confirmation?token="tokenexample"<br>
 
-Description : 
+Description : <br>
 This endpoint is used to validate your account. It is necessary to have a token that is linked to your account to validate the registration.<br>
 This token can only be found as a link in the confirmation email sent to you.<br>
 
@@ -71,7 +71,7 @@ You will be redirected to a page that will tell you that your registration has b
 Methode : POST <br>
 URL : /reconfirmation?email="example@gmail.com" <br>
 
-Description : 
+Description : <br>
 If you have lost the confirmation email or your link has expired, this endpoint allows you to request a new one.<br>
 
 Response : <br>
@@ -94,8 +94,8 @@ An email will be sent to your mailbox to confirm this action.<br>
 
 ### RESET PASSWORD 
 
-Methode : GET
-URL : /resetpassword?token="secretToken"
+Methode : GET <br>
+URL : /resetpassword?token="secretToken" <br>
 
 Description : <br>
 This endpoint is used to replace your password with a new password, given by the app.<br> 
