@@ -6,8 +6,6 @@ For the moment this project has not been put online, so it will only work locall
 Base URL : http://localhost:8081
 
 
-## Endpoint not requiring authentication : 
-
 ### REGISTER 
 
 Method : Post <br>
