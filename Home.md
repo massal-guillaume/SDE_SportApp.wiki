@@ -16,7 +16,7 @@ Description : <br>
 This endpoint allow you to register on the app. A unique email and username must be given.<br>
 After entering valid identifiers, you will receive an email to confirm your registration.
 
-REQUEST BODY  : 
+REQUEST BODY  : <br>
 {<br>    "email": "example@gmail.com",<br> 
         "username" : "example",<br> 
         "password" : "1234"<br> 
@@ -26,6 +26,7 @@ RESPONSE : <br>
 { <br>  "email": "example@gmail.com",<br> 
     "username": "example"<br> 
 }<br> 
+<br>
 The apps send your email and your username to confirm your registration.
 You will also receive an email to confirm your account.
 
