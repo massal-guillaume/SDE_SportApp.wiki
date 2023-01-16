@@ -10,7 +10,7 @@ Base URL : http://localhost:8081
 
 ### REGISTER 
 
-Methode : Post <br>
+Method : Post <br>
 URL : /register <br>
 
 Description : <br>
@@ -33,7 +33,7 @@ You will also receive an email to confirm your account.
 
 ### LOGIN 
 
-Methode : Post <br>
+Method : Post <br>
 URL : /login <br>
 
 Description : 
@@ -54,7 +54,7 @@ This is an exemple of the AUTH token that you will receive after a successful lo
 
 ### CONFIRMATION
 
-Methode : Post<br>
+Method : Post<br>
 URL : /confirmation?token="tokenexample"<br>
 
 Description : <br>
@@ -68,7 +68,7 @@ You will be redirected to a page that will tell you that your registration has b
 
 ### RECONFIRMATION
 
-Methode : POST <br>
+Method : POST <br>
 URL : /reconfirmation?email="example@gmail.com" <br>
 
 Description : <br>
@@ -84,7 +84,7 @@ The apps send your email and your username to confirm that you will receive a ne
 
 ### RESET PASSWORD REQUEST
 
-Methode : GET<br>
+Method : GET<br>
 URL : /resetpasswordRequest?email="example@gmail.com"<br>
 
 Description : <br>
@@ -94,7 +94,7 @@ An email will be sent to your mailbox to confirm this action.<br>
 
 ### RESET PASSWORD 
 
-Methode : GET <br>
+Method : GET <br>
 URL : /resetpassword?token="secretToken" <br>
 
 Description : <br>
