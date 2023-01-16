@@ -18,7 +18,7 @@ REQUEST BODY : <br>
 Method : GET <br>
 URL : /liste_exercice<br>
 
-Descriptions :
+Description :
  This endpoint allows you to get all the exercises available in the applications.<br>
  Their IDs allow you to save them to your own list.<br>
 
@@ -41,7 +41,7 @@ As an example this is the first exercise in the list that this endpoint will ret
 Method : POST 
 URL :  /save_exo?id=1
 
-Descriptions : <br>
+Description : <br>
 This endpoint allows you to save an exos of "exercise_list" in your own list, to be able to use it later.<br>
 
 ## EXERCICE
@@ -49,7 +49,7 @@ This endpoint allows you to save an exos of "exercise_list" in your own list, to
 Method : GET <br>
 URL : /exercice <br>
 
-Descritpions : <br>
+Descritpion : <br>
 This endpoint will return your complete exercise list saved in your personal list.<br>
 
 RESPONSE : <br>
@@ -71,7 +71,7 @@ RESPONSE : <br>
 Method : POST <br>
 URL : /exercice<br>
 
-Descriptions : <br>
+Description : <br>
 Allows you to update your evolutions in a chosen exos. <br>
 
 REQUEST BODY : <br>
